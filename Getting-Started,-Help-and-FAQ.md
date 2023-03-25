@@ -28,6 +28,9 @@
 ## It isn't working in one of my games!
 > Clickett simulates clicks as if they were coming from the mouse. This means it will work in any game a mouse does. If it isn't working in a specific game you may need to lower the clicking speed, if this doesn't work and you are certain it is working in other games, there may be an anti-auto clicker feature in the game.
 
+## Only 69 clicks per second??
+> At higher clicking speeds some games may struggle to keep up. In some cases, a game may start to lag when processing too many clicks. Other games might just limit how many clicks per second it accepts. For example, on cookie clicker you may only get 30-40 clicks per second, even if Clickett is clicking at 69 clicks per second. This is just because cookie clicker cannot handle that many clicks and skips some clicks.
+
 ## It laggs my computer!
 > Clickett has a simple interface and system which requires very little to run and the clicking function uses only a single thread. If the clicker laggs the computer, it is very likely that the clicking speed is set too high and the game is struggling to process all of the clicks. To fix this try lowering the clicking speed.
 
